@@ -1,0 +1,12 @@
+module.exports.authValidation = require('./auth.validation');
+module.exports.userValidation = require('./user.validation');
+module.exports.schoolValidation = require('./school.validation');
+module.exports.subjectValidation = require('./subject.validation');
+module.exports.studentValidation = require('./student.validation');
+module.exports.examValidation = require('./exam.validation');
+module.exports.scoreValidation = require('./score.validation');
+module.exports.classValidation = require('./classes.validation');
+module.exports.manageContentValidation = require('./managecontent.validation');
+module.exports.planValidation = require('./plan.validation');
+module.exports.subscriptionValidation = require('./subscription.validation');
+module.exports.statusValidation = require('./status.validation');

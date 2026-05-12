@@ -1,0 +1,13 @@
+###update school info
+POST http://localhost:3001/v1/schools/editschool HTTP/1.1
+content-type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJleUpoYkdjaU9pSklVekkxTmlJc0luUjVjQ0k2SWtwWFZDSjkuZXlKemRXSWlPaUkyTkRVMU1XSm1NREZrTWpSaE56RTNNek0xWlRFeU5qVWlMQ0p5YjJ4bElqb2ljM1Z3WlhJaUxDSnBZWFFpT2pFMk9EYzFOelkxTVRnc0ltVjRjQ0k2TVRZNU5UTTFNalV4T0N3aWRIbHdaU0k2SW5KbFpuSmxjMmdpZlEuaFlXTkFZY016SGU2R2JCUncwMnVhYVBQNlNjMklYek4za2psNVZiNENsYyIsInJvbGUiOiJzdXBlciIsImlhdCI6MTY4NzU3NjUxOCwiZXhwIjoxNjk1MzUyNTE4LCJ0eXBlIjoiYWNjZXNzIn0.mgYNaTCUdIhwiIqSf3P1O1VHVPP6M4tg5sw1QwwdfCg
+
+{
+    "id": "64762df177e6ee0a347ea47d",
+    "name": "manoj5 school updated",
+    "contactName": "manoj5 updated",
+    "mobileNumber": "9867012377",
+    "saveScore": true,
+    "alternateMobileNumber": "9867012367"
+}
